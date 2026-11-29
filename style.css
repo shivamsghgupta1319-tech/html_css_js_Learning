@@ -4,20 +4,19 @@
   Subject: HTML and CSS Introduction Lab (BCS352)
   University: Invertis University, Bareilly
 */
-/* Auto-fill Minmax Gallery Grid */
+/* Responsive Typography */
 body {
   font-family: Arial, sans-serif;
-  margin: 20px;
+  font-size: 1rem;
+  margin: 24px;
+  color: #1e293b;
 }
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 10px;
+h1 {
+  font-size: 1.5rem;
+  color: #1d4ed8;
 }
-.photo-box {
-  background-color: #0f766e;
-  color: white;
-  padding: 40px 10px;
-  text-align: center;
-  border-radius: 6px;
+@media (min-width: 600px) {
+  h1 {
+    font-size: 2.5rem;
+  }
 }
