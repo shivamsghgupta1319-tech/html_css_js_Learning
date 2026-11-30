@@ -3,8 +3,8 @@ INVERTIS UNIVERSITY, BAREILLY
 Department of Computer Science & Engineering
 JavaScript Programming Lab (BCS354)
 Student Name : Shivam Gupta | Roll No: 2510303486
-Assignment 11 - Question 3: Global Scope Variable
+Assignment 15 - Question 2: Promise Reject 120
 ======================================================================
 
 --- Execution Output ---
-Welcome to Sample College
+Marks out of range
