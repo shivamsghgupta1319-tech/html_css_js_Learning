@@ -4,19 +4,13 @@
   Subject: HTML and CSS Introduction Lab (BCS352)
   University: Invertis University, Bareilly
 */
-/* Responsive Typography */
-body {
+/* Scrollable Box */
+.scroll-box {
+  height: 120px;
+  overflow: auto;
+  border: 2px solid #64748b;
+  padding: 10px;
+  width: 280px;
+  background-color: #f8fafc;
   font-family: Arial, sans-serif;
-  font-size: 1rem;
-  margin: 24px;
-  color: #1e293b;
-}
-h1 {
-  font-size: 1.5rem;
-  color: #1d4ed8;
-}
-@media (min-width: 600px) {
-  h1 {
-    font-size: 2.5rem;
-  }
 }
