@@ -4,13 +4,21 @@
   Subject: HTML and CSS Introduction Lab (BCS352)
   University: Invertis University, Bareilly
 */
-/* Scrollable Box */
-.scroll-box {
-  height: 120px;
-  overflow: auto;
-  border: 2px solid #64748b;
-  padding: 10px;
-  width: 280px;
-  background-color: #f8fafc;
+/* Wrapping Cards */
+body {
   font-family: Arial, sans-serif;
+  margin: 20px;
+}
+.flex-wrap-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.card {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 16px;
+  width: 150px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
 }
