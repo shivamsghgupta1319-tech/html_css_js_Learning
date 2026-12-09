@@ -3,8 +3,8 @@ INVERTIS UNIVERSITY, BAREILLY
 Department of Computer Science & Engineering
 JavaScript Programming Lab (BCS354)
 Student Name : Shivam Gupta | Roll No: 2510303486
-Assignment 15 - Question 2: Promise Reject 120
+Assignment 09 - Question 4: Math Quiz Application
 ======================================================================
 
 --- Execution Output ---
-Marks out of range
+Quiz check evaluated 'Correct'

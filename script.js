@@ -2,16 +2,16 @@
   Student Name : Shivam Gupta
   Roll Number  : 2510303486
   Subject      : JavaScript Programming Lab (BCS354)
-  Assignment   : 15 - Question 2 (Promise Reject 120)
+  Assignment   : 09 - Question 4 (Math Quiz Application)
 */
 
-function checkMarks(marks) {
-  return new Promise((resolve, reject) => {
-    if (marks >= 0 && marks <= 100) {
-      resolve(marks);
-    } else {
-      reject(new Error("Marks out of range"));
-    }
-  });
-}
-checkMarks(120).catch((err) => console.log(err.message));
+document.getElementById("checkBtn").addEventListener("click", function() {
+  const selected = document.querySelector('input[name="ans"]:checked');
+  const resultDiv = document.getElementById("result");
+  if (selected && selected.value === "5") {
+    resultDiv.textContent = "Correct";
+    console.log("Quiz check evaluated 'Correct'");
+  } else {
+    resultDiv.textContent = "Try again";
+  }
+});
